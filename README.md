@@ -31,16 +31,11 @@ import hashlib
 python mainMD5.py
 ```
 
-## Contoh Status Output
-```text
-STATUS : DATA TIDAK BERUBAH
-```
+## Output Program
+![Output Program](output1.png)
 
-atau
+![Output Program](output2.png)
 
-```text
-STATUS : DATA TELAH DIMODIFIKASI
-```
 
 ## Kesimpulan
 Program berhasil mendeteksi perubahan data user menggunakan algoritma MD5 dengan membandingkan hash data awal dan hash data baru.
